@@ -1,424 +1,128 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Marsh & Ervin — December 12, 2026</title>
-<meta name="description" content="Marsh & Ervin — Wedding at National Shrine Padre Pio — Dec 12, 2026" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marsh & Ervin — Our Wedding</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Cormorant Garamond", serif;
+      background: linear-gradient(rgba(0, 30, 10, 0.6), rgba(0, 30, 10, 0.6)),
+        url("https://i.imgur.com/xIV358K.jpeg") center/cover no-repeat fixed;
+      color: #fff;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+    }
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    h1 {
+      font-size: 3.5rem;
+      letter-spacing: 3px;
+      color: #d4af37;
+      margin-bottom: 0.5rem;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    }
 
-<style>
-  :root{
-    --bg:#fbf9f6;
-    --sage:#aebfa6;
-    --deep:#3f4a3f;
-    --gold:#b98e40;
-    --ivory:#fffdf8;
-    --card:#ffffff;
-    --muted:#6d6d6d;
-    --shadow: 0 14px 40px rgba(20,20,20,0.06);
-    --maxw:1150px;
-  }
+    h2 {
+      font-weight: 400;
+      color: #e6e6e6;
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
 
-  *{box-sizing:border-box}
-  html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;color:var(--deep);background:linear-gradient(180deg,var(--ivory),#fbfbfb);-webkit-font-smoothing:antialiased}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
+    .countdown {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 2rem;
+      color: #fff;
+    }
 
-  /* NAV */
-  header.nav {
-    position:fixed;left:0;right:0;top:0;height:72px;display:flex;align-items:center;justify-content:center;z-index:90;
-    background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));
-    backdrop-filter: blur(6px);
-    border-bottom:1px solid rgba(0,0,0,0.04);
-  }
-  .nav-inner{max-width:var(--maxw);width:100%;display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
-  .brand{display:flex;gap:12px;align-items:center}
-  .brand .logo{width:52px;height:52px;border-radius:50%;background:linear-gradient(180deg,var(--ivory),#fff);display:grid;place-items:center;border:2px solid rgba(0,0,0,0.04);box-shadow:var(--shadow)}
-  .brand .logo .initial{font-family:Playfair Display,serif;font-size:20px;color:var(--deep)}
-  nav.primary{display:flex;gap:18px;align-items:center}
-  nav.primary a{font-weight:600;color:var(--deep);padding:8px 10px;border-radius:8px}
-  nav.primary a:hover{background:rgba(0,0,0,0.03)}
+    .info {
+      font-size: 1.1rem;
+      color: #f8f8f8;
+      line-height: 1.6;
+      background: rgba(0, 50, 20, 0.4);
+      display: inline-block;
+      padding: 1rem 2rem;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
 
-  /* INTRO (cinematic) */
-  .intro {
-    height:100vh;
-    display:grid;
-    place-items:center;
-    position:relative;
-    text-align:center;
-    overflow:hidden;
-    padding-top:72px; /* leave space for nav */
-    background:
-      linear-gradient(180deg, rgba(255,255,255,0.35), rgba(255,255,255,0.35)),
-      url('https://i.imgur.com/hRiv3m3.jpg') center/cover no-repeat;
-  }
-  .intro .blur {
-    position:absolute;inset:0;backdrop-filter: blur(6px) saturate(1.05);background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.08));
-  }
-  .intro-inner{position:relative;z-index:4;max-width:980px;padding:40px;border-radius:14px}
-  .monogram {
-    width:112px;height:112px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;
-    background:linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.72));
-    border:1px solid rgba(185,142,64,0.12); box-shadow:0 18px 40px rgba(0,0,0,0.08)
-  }
-  .monogram .m { font-family:Playfair Display,serif;font-size:34px;color:var(--deep);font-weight:700;letter-spacing:1px }
+    footer {
+      position: absolute;
+      bottom: 15px;
+      width: 100%;
+      font-size: 0.9rem;
+      color: #ccc;
+      letter-spacing: 1px;
+    }
 
-  .intro h1 { font-family: 'Cormorant Garamond', serif; font-size:48px; margin:0; color:var(--deep); line-height:1; }
-  .intro h1 .shimmer { display:inline-block; background:linear-gradient(90deg, rgba(185,142,64,0.15) 0%, rgba(185,142,64,0.45) 45%, rgba(185,142,64,0.15) 100%); background-size:200% 100%; -webkit-background-clip:text; background-clip:text; color:transparent; animation: shimmer 2.6s linear infinite; }
-  @keyframes shimmer { from { background-position:200% 0 } to { background-position:-200% 0 } }
-
-  .intro p.lead { margin:14px 0 0; color:var(--muted); font-size:16px; }
-  .intro .meta { margin-top:18px;color:var(--muted); display:flex;gap:12px;align-items:center;justify-content:center;font-size:14px;background:rgba(255,255,255,0.85); padding:8px 14px;border-radius:999px;border:1px solid rgba(0,0,0,0.04) }
-
-  .intro .cta { margin-top:22px;display:flex;gap:12px;justify-content:center }
-  .cta .btn { padding:10px 18px;border-radius:999px;font-weight:700;background:linear-gradient(180deg,var(--gold),#a8732a);color:#fff;box-shadow:0 10px 30px rgba(168,120,48,0.14) }
-  .cta .btn.alt { background:transparent;border:1px solid rgba(0,0,0,0.06);color:var(--deep) }
-
-  /* petals layer (subtle goldish bokeh dots) */
-  .petal { position:absolute;border-radius:50%; background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.95), rgba(255,250,230,0.95)); filter: blur(0.6px); opacity:0.9; box-shadow:0 6px 18px rgba(0,0,0,0.06) }
-
-  /* MAIN (hidden until intro end) */
-  main { max-width:var(--maxw); margin:28px auto 80px; padding:20px; transform:translateY(20px); opacity:0; transition:all .9s ease; }
-  main.visible { transform:none; opacity:1 }
-
-  .card { background:var(--card); border-radius:14px; padding:24px; box-shadow:var(--shadow); margin-bottom:26px; }
-
-  .two-col { display:grid; grid-template-columns: 1fr 360px; gap:26px; align-items:start; }
-  .lead-text { color:var(--muted); line-height:1.7 }
-
-  h2 { font-family: Playfair Display, serif; color:var(--deep); font-size:24px; margin:0 0 12px 0 }
-  .small { font-size:14px; color:var(--muted) }
-
-  /* countdown card */
-  .count-box { font-family: Playfair Display, serif; font-size:22px; color:var(--gold); margin-top:6px }
-
-  /* gallery */
-  .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:12px; }
-  .gallery .thumb { position:relative; overflow:hidden; border-radius:10px; cursor:pointer }
-  .gallery .thumb img{width:100%;height:220px;object-fit:cover; transition:transform .5s ease}
-  .gallery .thumb:hover img{transform:scale(1.05)}
-  .gallery .caption { position:absolute; left:12px; bottom:12px; color:#fff; font-weight:600; text-shadow:0 6px 18px rgba(0,0,0,0.36) }
-
-  /* entourage */
-  .ent-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin-top:12px }
-  .member { display:flex; gap:12px; align-items:center; background:linear-gradient(180deg, rgba(255,255,255,0.96), #fff); padding:12px; border-radius:10px }
-  .member img{width:64px;height:64px;border-radius:50%;object-fit:cover;box-shadow:0 10px 30px rgba(0,0,0,0.06)}
-
-  /* RSVP modal */
-  .modal-back { position:fixed; inset:0; display:none; align-items:center; justify-content:center; background:rgba(6,6,6,0.5); z-index:120 }
-  .modal { width:92%; max-width:520px; background:var(--card); padding:22px; border-radius:12px; box-shadow:0 20px 50px rgba(0,0,0,0.25) }
-
-  .form-row{display:flex;gap:10px}
-  .form-row .col{flex:1}
-
-  footer{ text-align:center; padding:28px 12px; color:var(--muted) }
-
-  /* music control + skip */
-  .music-control { position:fixed; left:18px; bottom:18px; z-index:120; background:rgba(255,255,255,0.95); padding:8px 12px; border-radius:999px; display:flex; gap:10px; align-items:center; box-shadow:0 12px 30px rgba(0,0,0,0.08) }
-  .skip { position:fixed; right:18px; bottom:18px; z-index:120; background:rgba(255,255,255,0.95); padding:8px 12px; border-radius:999px; box-shadow:0 12px 30px rgba(0,0,0,0.08); cursor:pointer }
-
-  /* responsive */
-  @media (max-width:980px){ .two-col{ grid-template-columns: 1fr } .gallery{ grid-template-columns:repeat(2,1fr) } nav.primary{display:none} .brand{gap:8px} }
-  @media (max-width:560px){ .intro h1{font-size:28px} .monogram{width:84px;height:84px} .gallery .thumb img{height:160px} }
-</style>
+    /* Floating gold sparkles animation */
+    @keyframes sparkle {
+      0%, 100% { opacity: 0.3; transform: translateY(0) scale(1); }
+      50% { opacity: 1; transform: translateY(-20px) scale(1.3); }
+    }
+    .sparkle {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #d4af37;
+      border-radius: 50%;
+      animation: sparkle 4s infinite ease-in-out;
+      opacity: 0.5;
+    }
+  </style>
 </head>
 <body>
+  <!-- Background sparkles -->
+  <div class="sparkle" style="top: 10%; left: 20%; animation-delay: 0s;"></div>
+  <div class="sparkle" style="top: 30%; left: 70%; animation-delay: 2s;"></div>
+  <div class="sparkle" style="top: 60%; left: 40%; animation-delay: 1s;"></div>
+  <div class="sparkle" style="top: 80%; left: 80%; animation-delay: 3s;"></div>
 
-<!-- NAV -->
-<header class="nav" role="banner">
-  <div class="nav-inner">
-    <div class="brand" aria-hidden>
-      <div class="logo"><div class="initial">M&E</div></div>
-      <div style="line-height:1">
-        <div style="font-weight:700">Marsh & Ervin</div>
-        <div style="font-size:12px;color:var(--muted)">Dec 12, 2026 · National Shrine Padre Pio</div>
-      </div>
-    </div>
+  <h1>Marsh & Ervin</h1>
+  <h2>December 12, 2026</h2>
 
-    <nav class="primary" role="navigation" aria-label="Primary">
-      <a href="#home">Home</a>
-      <a href="#story">Our Story</a>
-      <a href="#ceremony">Ceremony</a>
-      <a href="#entourage">Entourage</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#rsvp">RSVP</a>
-    </nav>
-  </div>
-</header>
+  <div class="countdown" id="countdown">Loading countdown...</div>
 
-<!-- Intro -->
-<section class="intro" id="home" aria-labelledby="intro-title">
-  <div class="blur" aria-hidden></div>
-
-  <div class="intro-inner" role="region" aria-label="Intro">
-    <div class="monogram" aria-hidden><div class="m">M & E</div></div>
-    <h1 id="intro-title"><span class="shimmer">Marsh & Ervin</span></h1>
-    <p class="lead" style="margin-top:12px;font-size:16px;color:var(--muted)"><em>With hearts full of love, we invite you to share this special day with us.</em></p>
-
-    <div class="meta" aria-hidden>
-      <div>Dec 12, 2026</div>
-      <div style="width:1px;height:18px;background:rgba(0,0,0,0.06)"></div>
-      <div>3:00 PM — National Shrine Padre Pio</div>
-    </div>
-
-    <div class="cta">
-      <a class="btn" id="enterBtn">Enter the Site</a>
-      <a class="btn alt" href="#ceremony">View Ceremony</a>
-    </div>
+  <div class="info">
+    💒 <strong>National Shrine of Padre Pio</strong><br />
+    ⏰ Ceremony at 3:00 PM<br />
+    🥂 Reception to Follow at The Green Leaf Events Place, Lipa Batangas
   </div>
 
-  <!-- decorative petals (JS will generate positions & animation) -->
-</section>
+  <footer>With love, always — M & E 💚</footer>
 
-<!-- MAIN -->
-<main id="mainContent" aria-hidden="true">
+  <!-- Background music -->
+  <audio id="bg-music" autoplay loop hidden>
+    <source src="https://cdn.pixabay.com/download/audio/2023/09/07/audio_2eeff7e0b1.mp3?filename=romantic-piano-instrumental-166401.mp3" type="audio/mp3">
+  </audio>
 
-  <!-- story + details -->
-  <section id="story" class="card">
-    <div class="two-col">
-      <div>
-        <h2>Our Story</h2>
-        <p class="lead-text">They met by chance, discovered shared values and gentle humor, and over time their friendship grew into deep love. Marsh & Ervin cherish faith, family, and the quiet moments — and now invite you to celebrate their promise of forever.</p>
-        <p style="margin-top:18px"><strong class="small">Ceremony:</strong> National Shrine Padre Pio • <strong class="small">Reception:</strong> The Green Leaf Events Place, Lipa Batangas</p>
-      </div>
+  <script>
+    // Countdown Timer
+    const weddingDate = new Date("December 12, 2026 15:00:00").getTime();
+    const countdownEl = document.getElementById("countdown");
 
-      <aside>
-        <div style="background:linear-gradient(180deg, rgba(255,255,255,0.9), #fff);padding:16px;border-radius:12px;box-shadow:var(--shadow)">
-          <div style="font-size:13px;color:var(--muted)">Countdown to the day</div>
-          <div class="count-box" id="countdownLarge">-- Days</div>
-          <div style="height:10px"></div>
-          <img src="https://i.imgur.com/xIV358K.jpg" alt="Venue image" style="width:100%;border-radius:8px;object-fit:cover">
-        </div>
-      </aside>
-    </div>
-  </section>
+    const timer = setInterval(() => {
+      const now = new Date().getTime();
+      const distance = weddingDate - now;
 
-  <!-- ceremony -->
-  <section id="ceremony" class="card">
-    <h2>Ceremony</h2>
-    <p class="small">National Shrine Padre Pio — please arrive by 2:45 PM for seating. The ceremony begins at 3:00 PM.</p>
-    <p style="margin-top:12px" class="small">Reception to follow at The Green Leaf Events Place, Lipa Batangas (6:00 PM).</p>
-    <p style="margin-top:12px"><a href="https://www.google.com/maps/search/National+Shrine+Padre+Pio" target="_blank" class="small">Open directions</a></p>
-  </section>
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
-  <!-- entourage -->
-  <section id="entourage" class="card">
-    <h2>Entourage</h2>
-    <div class="ent-grid">
-      <div class="member"><img src="https://i.imgur.com/qOzBjTP.jpg" alt="Jessica"><div class="meta"><b>Jessica Ramos</b><span>Maid of Honor</span></div></div>
-      <div class="member"><img src="https://i.imgur.com/hRiv3m3.jpg" alt="Daniel"><div class="meta"><b>Daniel Cruz</b><span>Best Man</span></div></div>
-      <div class="member"><img src="https://i.imgur.com/aUIIIMv.jpg" alt="Hannah"><div class="meta"><b>Hannah Lee</b><span>Bridesmaid</span></div></div>
-      <div class="member"><img src="https://i.imgur.com/fg6Y7U5.jpg" alt="Ryan"><div class="meta"><b>Ryan Santos</b><span>Groomsman</span></div></div>
-    </div>
-  </section>
+      countdownEl.innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
 
-  <!-- gallery -->
-  <section id="gallery" class="card">
-    <h2>Gallery</h2>
-    <div class="gallery" aria-live="polite">
-      <div class="thumb" data-src="https://i.imgur.com/hRiv3m3.jpg"><img src="https://i.imgur.com/hRiv3m3.jpg" alt="Marsh & Ervin 1" loading="lazy"><div class="caption">Marsh & Ervin</div></div>
-      <div class="thumb" data-src="https://i.imgur.com/qOzBjTP.jpg"><img src="https://i.imgur.com/qOzBjTP.jpg" alt="Couple" loading="lazy"><div class="caption">Sunlit moment</div></div>
-      <div class="thumb" data-src="https://i.imgur.com/xIV358K.jpg"><img src="https://i.imgur.com/xIV358K.jpg" alt="Venue" loading="lazy"><div class="caption">The shrine</div></div>
-      <div class="thumb" data-src="https://i.imgur.com/fg6Y7U5.jpg"><img src="https://i.imgur.com/fg6Y7U5.jpg" alt="Friends" loading="lazy"><div class="caption">Friends & family</div></div>
-      <div class="thumb" data-src="https://i.imgur.com/hRiv3m3.jpg"><img src="https://i.imgur.com/hRiv3m3.jpg" alt="Couple 2" loading="lazy"></div>
-      <div class="thumb" data-src="https://i.imgur.com/qOzBjTP.jpg"><img src="https://i.imgur.com/qOzBjTP.jpg" alt="Couple 3" loading="lazy"></div>
-    </div>
-  </section>
-
-  <!-- RSVP -->
-  <section id="rsvp" class="card">
-    <h2>RSVP</h2>
-    <p class="small">Please let us know if you'll join our celebration. This form is a demo — responses are shown locally. Replace with Google Form or server endpoint when ready.</p>
-
-    <div style="max-width:720px;margin:14px auto 0">
-      <div class="form-row">
-        <div class="col"><input id="name" placeholder="Full name" style="padding:12px;border-radius:8px;border:1px solid #eee;width:100%"></div>
-        <div class="col"><input id="email" placeholder="Email (optional)" style="padding:12px;border-radius:8px;border:1px solid #eee;width:100%"></div>
-      </div>
-      <div style="margin-top:10px">
-        <select id="attend" style="width:100%;padding:12px;border-radius:8px;border:1px solid #eee">
-          <option value="yes">Accepts with pleasure</option>
-          <option value="no">Regretfully declines</option>
-        </select>
-      </div>
-      <div style="margin-top:10px">
-        <textarea id="message" placeholder="Message for the couple (optional)" style="width:100%;padding:12px;border-radius:8px;border:1px solid #eee" rows="3"></textarea>
-      </div>
-
-      <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:12px">
-        <button id="sendRsvp" style="background:linear-gradient(180deg,var(--gold),#a8732a);color:#fff;border:none;padding:10px 16px;border-radius:10px;font-weight:700">Send RSVP</button>
-        <button id="clearRsvp" style="background:transparent;border:1px solid #ddd;padding:10px 14px;border-radius:10px;cursor:pointer">Clear</button>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div style="font-weight:600">Made with love — Marsh & Ervin</div>
-    <div style="margin-top:6px;color:var(--muted)">December 12, 2026 • National Shrine Padre Pio</div>
-  </footer>
-</main>
-
-<!-- Lightbox Modal -->
-<div class="modal-back" id="lightbox" aria-hidden="true">
-  <div class="modal" id="lightboxContent" style="max-width:900px;">
-    <button id="lbClose" style="float:right;background:transparent;border:0;font-size:18px;cursor:pointer">✕</button>
-    <img id="lbImage" src="" alt="enlarged photo" style="width:100%;border-radius:8px;display:block;margin-top:6px">
-  </div>
-</div>
-
-<!-- RSVP modal (used only for confirmation messages) -->
-<div class="modal-back" id="modalConfirm" aria-hidden="true" style="display:none;align-items:center;justify-content:center">
-  <div class="modal" style="text-align:center">
-    <h3 style="margin:0 0 6px;font-family:Playfair Display,serif">Thank you</h3>
-    <p style="color:var(--muted)">Your RSVP has been recorded (demo). We look forward to celebrating with you!</p>
-    <div style="margin-top:12px"><button id="closeConfirm" style="background:linear-gradient(180deg,var(--gold),#a8732a);color:#fff;border:none;padding:8px 14px;border-radius:8px">Close</button></div>
-  </div>
-</div>
-
-<!-- Music control + Skip -->
-<div class="music-control" aria-hidden>
-  <button id="musicBtn" title="Play / Pause">⏸️</button>
-  <div style="font-size:13px;color:var(--deep)">Music</div>
-</div>
-<div class="skip" id="skipIntro" title="Skip intro">Skip Intro</div>
-
-<!-- Audio: royalty-free instrumental placeholder (replace with your own hosted file if you have it) -->
-<audio id="bgAudio" loop preload="auto">
-  <source src="https://cdn.pixabay.com/download/audio/2021/10/12/audio_9c9f3a3f5d.mp3?filename=sweet-piano-111378.mp3" type="audio/mpeg">
-  <source src="https://filesamples.com/samples/audio/mp3/sample3.mp3" type="audio/mpeg">
-</audio>
-
-<script>
-/* ---------- Page flow: intro -> main ---------- */
-const enterBtn = document.getElementById('enterBtn');
-const intro = document.querySelector('.intro');
-const main = document.getElementById('mainContent');
-const skipIntro = document.getElementById('skipIntro');
-
-let introTimer = setTimeout(openMain, 8500); // auto open after 8.5s
-
-function openMain(){
-  clearTimeout(introTimer);
-  if(!intro) return;
-  intro.style.transition = 'opacity .7s ease';
-  intro.style.opacity = '0';
-  setTimeout(()=> { intro.style.display = 'none'; main.setAttribute('aria-hidden','false'); main.classList.add('visible'); window.scrollTo({top:0}); }, 750);
-}
-enterBtn.addEventListener('click', openMain);
-skipIntro.addEventListener('click', openMain);
-
-/* ---------- petals subtle motion (regenerate gracefully) ---------- */
-(function createPetals(){
-  const count = 18;
-  for(let i=0;i<count;i++){
-    const d = document.createElement('div');
-    d.className = 'petal';
-    const w = 10 + Math.random()*26;
-    d.style.width = d.style.height = w + 'px';
-    d.style.left = (Math.random()*100) + 'vw';
-    d.style.top = (-10 - Math.random()*30) + 'vh';
-    d.style.opacity = 0.6 + Math.random()*0.4;
-    document.querySelector('.intro').appendChild(d);
-    // animate via JS (varying speed)
-    animatePetal(d);
-    setInterval(()=> animatePetal(d), 9000 + Math.random()*8000);
-  }
-  function animatePetal(el){
-    const dur = 7000 + Math.random()*9000;
-    el.style.transition = `transform ${dur}ms linear, top ${dur}ms linear, left ${dur}ms linear, opacity ${dur/3}ms linear`;
-    requestAnimationFrame(()=>{
-      el.style.top = 100 + Math.random()*20 + 'vh';
-      el.style.left = (Math.random()*100) + 'vw';
-      el.style.transform = `rotate(${Math.random()*720}deg)`;
-      el.style.opacity = 0.1 + Math.random()*0.9;
-    });
-    // reset after dur
-    setTimeout(()=> {
-      el.style.transition = 'none';
-      el.style.top = (-10 - Math.random()*20) + 'vh';
-      el.style.left = (Math.random()*100) + 'vw';
-    }, dur + 200);
-  }
-})();
-
-/* ---------- Audio control ---------- */
-const audio = document.getElementById('bgAudio');
-const musicBtn = document.getElementById('musicBtn');
-let playing = false;
-audio.volume = 0.55; // gentle
-audio.play().then(()=>{ playing=true; musicBtn.textContent='⏸️'; }).catch(()=>{ playing=false; musicBtn.textContent='▶️'; });
-// toggle
-musicBtn.addEventListener('click', ()=>{
-  if(playing){ audio.pause(); musicBtn.textContent='▶️'; playing=false; }
-  else{ audio.play().then(()=>{ musicBtn.textContent='⏸️'; playing=true; }).catch(()=>{ alert('Tap to enable audio in your browser'); }); }
-});
-
-/* ---------- Countdown ---------- */
-const target = new Date(2026,11,12,15,0,0); // Dec 12 2026 15:00 local
-const countdownEl = document.getElementById('countdownLarge');
-function updateCountdown(){
-  const now = new Date();
-  let diff = Math.max(0, target - now);
-  const s = Math.floor(diff/1000);
-  const days = Math.floor(s/(24*3600));
-  const hours = Math.floor((s % (24*3600))/3600);
-  const mins = Math.floor((s % 3600)/60);
-  countdownEl.textContent = `${days}d ${String(hours).padStart(2,'0')}h ${String(mins).padStart(2,'0')}m`;
-  if(diff<=0){ countdownEl.textContent = "Today is the day 💍"; clearInterval(iCount); }
-}
-updateCountdown(); const iCount = setInterval(updateCountdown,1000);
-
-/* ---------- Lightbox gallery ---------- */
-const thumbs = document.querySelectorAll('.gallery .thumb');
-const lb = document.getElementById('lightbox');
-const lbImg = document.getElementById('lbImage');
-const lbClose = document.getElementById('lbClose');
-thumbs.forEach(t=>{
-  t.addEventListener('click', ()=> {
-    const src = t.dataset.src || t.querySelector('img').src;
-    lbImg.src = src;
-    lb.style.display = 'flex'; lb.setAttribute('aria-hidden','false');
-  });
-});
-lbClose.addEventListener('click', ()=> { lb.style.display='none'; lb.setAttribute('aria-hidden','true'); });
-lb.addEventListener('click', (e)=> { if(e.target === lb) { lb.style.display='none'; lb.setAttribute('aria-hidden','true'); } });
-
-/* ---------- RSVP handling (demo) ---------- */
-const sendRsvp = document.getElementById('sendRsvp');
-const clearRsvp = document.getElementById('clearRsvp');
-const modalConfirm = document.getElementById('modalConfirm');
-const closeConfirm = document.getElementById('closeConfirm');
-
-sendRsvp.addEventListener('click', ()=>{
-  const name = document.getElementById('name').value || 'Guest';
-  const attend = document.getElementById('attend').value;
-  // Simple "demo" store in localStorage (so it's not lost on refresh)
-  const record = {name, attend, email: document.getElementById('email').value || '', message: document.getElementById('message').value || '' , time: new Date().toISOString()};
-  const arr = JSON.parse(localStorage.getItem('rsvps') || '[]');
-  arr.push(record);
-  localStorage.setItem('rsvps', JSON.stringify(arr));
-  // show thank you modal
-  modalConfirm.style.display = 'flex';
-  modalConfirm.setAttribute('aria-hidden','false');
-});
-clearRsvp.addEventListener('click', ()=> {
-  document.getElementById('name').value=''; document.getElementById('email').value=''; document.getElementById('message').value=''; document.getElementById('attend').value='yes';
-});
-closeConfirm.addEventListener('click', ()=> { modalConfirm.style.display='none'; modalConfirm.setAttribute('aria-hidden','true'); });
-
-/* ---------- Intersection observer: reveal cards ---------- */
-const obs = new IntersectionObserver((entries)=> {
-  entries.forEach(e=>{
-    if(e.isIntersecting) e.target.classList.add('visible');
-  });
-}, {threshold: 0.08});
-
-document.querySelectorAll('.card').forEach(c=>obs.observe(c));
-
-/* ---------- small perf: lazy images ---------- */
-document.addEventListener('DOMContentLoaded', ()=>{ document.querySelectorAll('img').forEach(i=> i.loading='lazy'); });
-</script>
+      if (distance < 0) {
+        clearInterval(timer);
+        countdownEl.innerHTML = "Today is the Day 💍";
+      }
+    }, 1000);
+  </script>
 </body>
 </html>
